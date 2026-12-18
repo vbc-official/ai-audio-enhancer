@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-audio-enhancer",
   "homepage": "https://github.com/vbc-official",
-  "description": "Diagnose audio issues and configure EQ, compression, de-essing, noise reduction, and LUFS loudness. Chẩn đoán và thiết lập chuỗi xử lý lọc ồn, cân bằng âm sắc và chuẩn hóa âm lượng LUFS. Target: Podcasters, Video Editors / Người làm Podcast, Dựng phim.",
+  "description": "Diagnose audio issues and configure EQ, compression, de-essing, noise reduction, and LUFS | Chẩn đoán và thiết lập chuỗi xử lý lọc ồn, cân bằng âm sắc và chuẩn hóa âm lượng LUFS",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "When voiceover, podcast dialogue, or video audio sounds muddy, harsh, noisy, echoey, or inconsistent in volume",
