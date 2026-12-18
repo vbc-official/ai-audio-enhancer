@@ -1,13 +1,7 @@
 ---
 name: ai-audio-enhancer
-description: "Diagnose audio issues and configure EQ, compression, de-essing, noise reduction, and LUFS loudness. Chẩn đoán và thiết lập chuỗi xử lý lọc ồn, cân bằng âm sắc và chuẩn hóa âm lượng LUFS."
-metadata:
-  title: "AI Audio Enhancer"
-  group: "Global Bilingual"
-  target_users: "Podcasters, Video Editors / Người làm Podcast, Dựng phim"
-  menu_categories:
-    - "Video & Audio"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Audio Enhancer: Diagnose audio issues and configure EQ, compression, de-essing, noise reduction, and LUFS loudness. Chẩn đoán và thiết lập chuỗi xử lý lọc ồn, cân bằng âm sắc và chuẩn hóa âm lượng LUFS.
 ---
 
 # AI Audio Enhancer
